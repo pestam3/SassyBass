@@ -68,7 +68,7 @@ volatile bool speechPlaying = false;    // set by the audio task while sound is 
 volatile bool mouthEnabled = true;      // false = mouth stays shut (songs with mouth movement turned off)
 volatile bool replyComplete = true;     // Gemini finished sending the current reply's audio
 volatile int digitalGainPct = 100;     // serial "gain=NN": scale samples before the codec (headroom test)
-volatile bool waitWholeReply = false;  // serial "buffer=full": play only after the whole reply arrived (Wi-Fi quiet)
+volatile bool waitWholeReply = true;  // serial "buffer=full": play only after the whole reply arrived (Wi-Fi quiet)
 volatile uint32_t audioGaps = 0;        // playback ran dry mid-reply (diagnostics)
 // Per-reply audio diagnostics, printed when Billy finishes talking
 volatile uint32_t stChunks = 0, stBytes = 0, stBadChunks = 0, stOddChunks = 0;
