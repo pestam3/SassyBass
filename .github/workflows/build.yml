@@ -28,7 +28,7 @@ env:
   ESP32_CORE: "3.3.12"
   FQBN: "esp32:esp32:esp32s3:FlashSize=16M,PartitionScheme=esp_sr_16,PSRAM=opi,CDCOnBoot=cdc"
   SKETCH: firmware/SassyBass
-  PAGES_URL: https://snydergj.github.io/SassyBass
+  PAGES_URL: https://pestam3.github.io/SassyBass
 
 jobs:
   build:
