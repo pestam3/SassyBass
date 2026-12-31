@@ -76,10 +76,10 @@
 
 // ---------- Motors / button (LCD header pins, free when no LCD) ----------
 // Check the silkscreen on your board's LCD header before wiring.
-#define MOUTH_IN1      4    // DRV8833 AIN1
-#define MOUTH_IN2      5    // DRV8833 AIN2
-#define BODY_IN1       7    // DRV8833 BIN1  (forward = head turns out)
-#define BODY_IN2       8    // DRV8833 BIN2  (reverse = tail flaps)
+#define MOUTH_IN1      5    // DRV8833 AIN1
+#define MOUTH_IN2      4    // DRV8833 AIN2
+#define BODY_IN1       8    // DRV8833 BIN1  (forward = head turns out)
+#define BODY_IN2       7    // DRV8833 BIN2  (reverse = tail flaps)
 #define TALK_BTN_PIN   9    // Billy's red button, other side to GND
 
 #define MOTOR_PWM_HZ   20000
